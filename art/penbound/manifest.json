@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "scope": "Base Camp vertical slice; artwork only, no application changes",
+  "assetBase": "/art/penbound/",
+  "logicalViewport": [
+    480,
+    270
+  ],
+  "rendering": {
+    "imageRendering": "pixelated",
+    "integerScalingPreferred": true,
+    "coordinates": "logical pixels, origin top left",
+    "anchor": "bottom center for world sprites; center for inventory items"
+  },
+  "character": {
+    "frameSize": [
+      48,
+      48
+    ],
+    "atlas": "character/atlas.png",
+    "paletteMaskAtlas": "character/palette-mask-atlas.png",
+    "atlasColumns": 4,
+    "rowOrder": [
+      "idle",
+      "walk",
+      "climb",
+      "inspect",
+      "write",
+      "think",
+      "cast",
+      "backpack",
+      "celebrate"
+    ],
+    "groundAnchor": [
+      24,
+      47
+    ],
+    "frames": {
+      "idle": [
+        "character/idle-0.png",
+        "character/idle-1.png",
+        "character/idle-2.png",
+        "character/idle-3.png"
+      ],
+      "walk": [
+        "character/walk-0.png",
+        "character/walk-1.png",
+        "character/walk-2.png",
+        "character/walk-3.png"
+      ],
+      "climb": [
+        "character/climb-0.png",
+        "character/climb-1.png",
+        "character/climb-2.png",
+        "character/climb-3.png"
+      ],
+      "inspect": [
+        "character/inspect-0.png",
+        "character/inspect-1.png",
+        "character/inspect-2.png",
+        "character/inspect-3.png"
+      ],
+      "write": [
+        "character/write-0.png",
+        "character/write-1.png",
+        "character/write-2.png",
+        "character/write-3.png"
+      ],
+      "think": [
+        "character/think-0.png",
+        "character/think-1.png",
+        "character/think-2.png",
+        "character/think-3.png"
+      ],
+      "cast": [
+        "character/cast-0.png",
+        "character/cast-1.png",
+        "character/cast-2.png",
+        "character/cast-3.png"
+      ],
+      "backpack": [
+        "character/backpack-0.png",
+        "character/backpack-1.png",
+        "character/backpack-2.png",
+        "character/backpack-3.png"
+      ],
+      "celebrate": [
+        "character/celebrate-0.png",
+        "character/celebrate-1.png",
+        "character/celebrate-2.png",
+        "character/celebrate-3.png"
+      ]
+    },
+    "frameDurationMs": {
+      "idle": 220,
+      "walk": 120,
+      "climb": 150,
+      "inspect": 180,
+      "write": 180,
+      "think": 220,
+      "cast": 130,
+      "backpack": 180,
+      "celebrate": 170
+    },
+    "maskColors": {
+      "hair": "#ff0000",
+      "skin": "#00ff00",
+      "jacket": "#0000ff",
+      "backpack": "#ffff00"
+    },
+    "paletteMasks": "approximate, review before shipping; recolor by luminance; hairstyles not rigged",
+    "paletteOptions": {
+      "skin": [
+        "#f0bf98",
+        "#d8a079",
+        "#ad7456",
+        "#754b3e"
+      ],
+      "hair": [
+        "#634039",
+        "#29252e",
+        "#d0a65b",
+        "#b95840",
+        "#b7bac4"
+      ],
+      "jacket": [
+        "#b84345",
+        "#426eac",
+        "#637a43",
+        "#c59b43",
+        "#43454d"
+      ],
+      "backpack": [
+        "#b78449",
+        "#667648",
+        "#4f719a",
+        "#a44742"
+      ]
+    }
+  },
+  "scene": {
+    "layers": [
+      {
+        "file": "base-camp/backdrop.png",
+        "at": [
+          0,
+          0
+        ],
+        "parallax": 0.15
+      },
+      {
+        "file": "base-camp/forest.png",
+        "at": [
+          0,
+          0
+        ],
+        "parallax": 0.35
+      },
+      {
+        "file": "base-camp/terrain.png",
+        "at": [
+          0,
+          220
+        ],
+        "parallax": 1
+      }
+    ],
+    "props": [
+      {
+        "file": "base-camp/tent.png",
+        "at": [
+          84,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/flag.png",
+        "at": [
+          61,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/lamp-post.png",
+        "at": [
+          172,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/crate-stack.png",
+        "at": [
+          195,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/campfire.png",
+        "at": [
+          240,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/trail-sign.png",
+        "at": [
+          403,
+          220
+        ]
+      },
+      {
+        "file": "base-camp/fence.png",
+        "at": [
+          454,
+          220
+        ]
+      }
+    ],
+    "sampleHotspots": [
+      {
+        "id": "bottle",
+        "sprite": "objects/bottle.png",
+        "at": [
+          283,
+          219
+        ],
+        "accessibleName": "Plastic bottle"
+      },
+      {
+        "id": "rubbish",
+        "sprite": "objects/rubbish.png",
+        "at": [
+          319,
+          219
+        ],
+        "accessibleName": "Rubbish"
+      },
+      {
+        "id": "bird",
+        "sprite": "objects/bird-distressed.png",
+        "resolvedSprite": "objects/bird-sheltered.png",
+        "at": [
+          354,
+          219
+        ],
+        "accessibleName": "Bird needing shelter"
+      },
+      {
+        "id": "recycling",
+        "sprite": "objects/recycle-bin.png",
+        "at": [
+          390,
+          219
+        ],
+        "accessibleName": "Recycling container"
+      },
+      {
+        "id": "guardian",
+        "sprite": "objects/guardian-awake.png",
+        "resolvedSprite": "objects/guardian-resolved.png",
+        "at": [
+          420,
+          219
+        ],
+        "accessibleName": "Rubbish Guardian"
+      }
+    ],
+    "routeExample": [
+      [
+        128,
+        220
+      ],
+      [
+        165,
+        220
+      ],
+      [
+        206,
+        220
+      ],
+      [
+        252,
+        220
+      ],
+      [
+        294,
+        220
+      ],
+      [
+        335,
+        220
+      ],
+      [
+        377,
+        220
+      ],
+      [
+        419,
+        220
+      ]
+    ],
+    "notes": "Placement examples only; existing activity data controls visibility, route and educational outcomes. Guardian and bird variants need not appear simultaneously."
+  },
+  "objects": {
+    "bottle": {
+      "file": "objects/bottle.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "can": {
+      "file": "objects/can.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "rubbish": {
+      "file": "objects/rubbish.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "recycle-bin": {
+      "file": "objects/recycle-bin.png",
+      "size": [
+        36,
+        42
+      ],
+      "anchor": "bottom-center"
+    },
+    "seedling-small": {
+      "file": "objects/seedling-small.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "seedling-medium": {
+      "file": "objects/seedling-medium.png",
+      "size": [
+        24,
+        32
+      ],
+      "anchor": "bottom-center"
+    },
+    "seedling-large": {
+      "file": "objects/seedling-large.png",
+      "size": [
+        28,
+        40
+      ],
+      "anchor": "bottom-center"
+    },
+    "bird-normal": {
+      "file": "objects/bird-normal.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "bird-distressed": {
+      "file": "objects/bird-distressed.png",
+      "size": [
+        36,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "bird-sheltered": {
+      "file": "objects/bird-sheltered.png",
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center"
+    },
+    "water-clean": {
+      "file": "objects/water-clean.png",
+      "size": [
+        80,
+        56
+      ],
+      "anchor": "bottom-center"
+    },
+    "water-polluted": {
+      "file": "objects/water-polluted.png",
+      "size": [
+        80,
+        56
+      ],
+      "anchor": "bottom-center"
+    },
+    "water-restored": {
+      "file": "objects/water-restored.png",
+      "size": [
+        80,
+        56
+      ],
+      "anchor": "bottom-center"
+    },
+    "guardian-inactive": {
+      "file": "objects/guardian-inactive.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center"
+    },
+    "guardian-awake": {
+      "file": "objects/guardian-awake.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center"
+    },
+    "guardian-resolved": {
+      "file": "objects/guardian-resolved.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center"
+    },
+    "rock": {
+      "file": "objects/rock.png",
+      "size": [
+        36,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "log": {
+      "file": "objects/log.png",
+      "size": [
+        40,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "bush": {
+      "file": "objects/bush.png",
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center"
+    },
+    "mushroom": {
+      "file": "objects/mushroom.png",
+      "size": [
+        28,
+        28
+      ],
+      "anchor": "bottom-center"
+    },
+    "flowers": {
+      "file": "objects/flowers.png",
+      "size": [
+        28,
+        28
+      ],
+      "anchor": "bottom-center"
+    },
+    "grass": {
+      "file": "objects/grass.png",
+      "size": [
+        28,
+        24
+      ],
+      "anchor": "bottom-center"
+    },
+    "leaf": {
+      "file": "objects/leaf.png",
+      "size": [
+        40,
+        28
+      ],
+      "anchor": "bottom-center"
+    }
+  },
+  "backpack": {
+    "openingFrames": [
+      "backpack/open-0.png",
+      "backpack/open-1.png",
+      "backpack/open-2.png",
+      "backpack/open-3.png"
+    ],
+    "frameDurationMs": 90,
+    "emptyInterior": "backpack/empty-inventory.png",
+    "referenceInventory": "backpack/open-inventory.png",
+    "illustratedInventoryItemCenters": {
+      "map": [
+        89,
+        111
+      ],
+      "journal": [
+        147,
+        108
+      ],
+      "lantern": [
+        205,
+        107
+      ],
+      "mirror": [
+        85,
+        175
+      ],
+      "parchment": [
+        145,
+        182
+      ],
+      "gear": [
+        205,
+        180
+      ]
+    },
+    "size": [
+      288,
+      256
+    ],
+    "items": [
+      {
+        "id": "map",
+        "file": "backpack/map.png",
+        "center": [
+          84,
+          96
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      },
+      {
+        "id": "journal",
+        "file": "backpack/journal.png",
+        "center": [
+          145,
+          95
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      },
+      {
+        "id": "lantern",
+        "file": "backpack/lantern.png",
+        "center": [
+          204,
+          97
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      },
+      {
+        "id": "mirror",
+        "file": "backpack/mirror.png",
+        "center": [
+          85,
+          174
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      },
+      {
+        "id": "parchment",
+        "file": "backpack/parchment.png",
+        "center": [
+          146,
+          174
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      },
+      {
+        "id": "gear",
+        "file": "backpack/gear.png",
+        "center": [
+          205,
+          176
+        ],
+        "hitSize": [
+          56,
+          62
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "parchment": "ui/parchment.png",
+    "dialogue": "ui/dialogue.png",
+    "notes": "Use CSS nine-slice or solid surfaces, real selectable text and buttons; no text baked in."
+  }
+}
