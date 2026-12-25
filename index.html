@@ -20,5 +20,18 @@
       </div>
     </div>
     <noscript>Enable JavaScript to use Penbound.</noscript>
+    <script type="module">
+      // Footer link to the project documents on GitHub.
+      const footer = document.querySelector('.site-footer');
+      if (footer) {
+        const link = document.createElement('a');
+        link.href = 'https://github.com/AceUtmost/penbound/tree/main/docs';
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = 'Project documents / Proje belgeleri (GitHub)';
+        link.style.cssText = 'color:#f2cf87;font-weight:600;text-decoration:underline;padding:.4rem 0';
+        footer.insertBefore(link, footer.lastElementChild);
+      }
+    </script>
   </body>
 </html>
